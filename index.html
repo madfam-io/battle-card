@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Dossier: Eugene Lee (ChannelMeter)</title>
+    <meta name="description" content="Accessible strategic dossier for discovery call with Eugene Lee.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Google Fonts: Inter for readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'nd-bg-light': '#f8fafc',
+                        'nd-bg-dark': '#0f172a',
+                        'nd-card-light': '#ffffff',
+                        'nd-card-dark': '#1e293b',
+                        'nd-text-light': '#334155',
+                        'nd-text-dark': '#e2e8f0',
+                        'nd-accent': '#3b82f6',
+                        'nd-warning': '#f59e0b',
+                        'nd-danger': '#ef4444',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom accessibility adjustments */
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        .card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        /* Focus styles for keyboard navigation */
+        button:focus-visible, a:focus-visible, summary:focus-visible {
+            outline: 3px solid #3b82f6;
+            outline-offset: 2px;
+        }
+
+        /* Hide scrollbar for cleaner mobile look but allow scrolling */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-nd-bg-light dark:bg-nd-bg-dark text-nd-text-light dark:text-nd-text-dark font-sans antialiased min-h-screen pb-24 selection:bg-indigo-100 dark:selection:bg-indigo-900">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-nd-card-light/90 dark:bg-nd-card-dark/90 backdrop-blur-md shadow-sm border-b border-slate-200 dark:border-slate-700">
+        <div class="max-w-3xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-indigo-100 dark:bg-indigo-900/50 p-1.5 rounded-lg">
+                    <i class="ph-fill ph-strategy text-xl text-indigo-600 dark:text-indigo-400"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-base leading-tight">Eugene Lee <span class="hidden sm:inline text-slate-400">|</span> <span class="block sm:inline text-xs font-normal text-slate-500 dark:text-slate-400">Strategic Discovery</span></h1>
+                </div>
+            </div>
+            <button id="theme-toggle" class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle Dark Mode">
+                <i class="ph-fill ph-moon text-xl dark:hidden"></i>
+                <i class="ph-fill ph-sun text-xl hidden dark:block text-amber-400"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-6 space-y-6">
+
+        <!-- 1. Critical Disambiguation -->
+        <section class="bg-red-50 dark:bg-red-900/20 border-l-4 border-red-500 p-4 rounded-r-lg shadow-sm animate-pulse" role="alert">
+            <div class="flex items-start gap-3">
+                <i class="ph-fill ph-warning-octagon text-2xl text-red-600 dark:text-red-400 shrink-0 mt-0.5"></i>
+                <div>
+                    <h2 class="font-bold text-red-700 dark:text-red-300 uppercase tracking-wide text-xs">Failure Mode Evasion</h2>
+                    <p class="text-sm font-bold mt-1 text-red-900 dark:text-red-100">
+                        Do NOT confuse ChannelMeter with <span class="underline decoration-wavy">Meter.com</span> (Hardware/DNS).
+                    </p>
+                    <div class="mt-2 flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-1 text-[10px] font-mono font-bold bg-red-100 dark:bg-red-900/40 px-2 py-1 rounded text-red-800 dark:text-red-200">
+                            <i class="ph-bold ph-prohibit"></i> "Cabling"
+                        </span>
+                        <span class="inline-flex items-center gap-1 text-[10px] font-mono font-bold bg-red-100 dark:bg-red-900/40 px-2 py-1 rounded text-red-800 dark:text-red-200">
+                            <i class="ph-bold ph-prohibit"></i> "Office Wifi"
+                        </span>
+                        <span class="inline-flex items-center gap-1 text-[10px] font-mono font-bold bg-red-100 dark:bg-red-900/40 px-2 py-1 rounded text-red-800 dark:text-red-200">
+                            <i class="ph-bold ph-prohibit"></i> "DNS"
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Executive Briefing -->
+        <section id="briefing" class="scroll-mt-24 bg-slate-900 text-slate-50 p-5 rounded-xl shadow-lg relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-indigo-500 rounded-full blur-3xl opacity-20 -mr-10 -mt-10"></div>
+            <div class="relative z-10">
+                <h2 class="text-xs font-bold text-indigo-300 uppercase tracking-widest mb-1">Strategic Context</h2>
+                <div class="text-lg font-bold">Not just "Staff Augmentation"</div>
+                <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                    This is likely a search for a <strong class="text-white">Strategic Technical Partner</strong> to navigate architectural transitions (Legacy -> Fintech) that his current team cannot address due to the CTO vacuum.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Target Profile & Psychometrics -->
+        <section id="profile" class="scroll-mt-24 space-y-4">
+            <div class="flex items-center justify-between">
+                <h2 class="text-lg font-bold flex items-center gap-2">
+                    <i class="ph-fill ph-user-focus text-indigo-500"></i> Target Profile
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- The Persona -->
+                <div class="bg-nd-card-light dark:bg-nd-card-dark p-5 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 card">
+                    <h3 class="font-bold text-base mb-1">"Dr. TubeMogul"</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mb-3 uppercase tracking-wide">Infrastructure Veteran (2007-2010)</p>
+                    <p class="text-sm leading-relaxed mb-3">
+                        He understands the "plumbing" of video (VAST tags, attribution). Not a pandemic-era tourist.
+                    </p>
+                    <div class="bg-indigo-50 dark:bg-indigo-900/20 p-2 rounded border border-indigo-100 dark:border-indigo-800/50">
+                        <p class="text-xs italic text-indigo-700 dark:text-indigo-300">
+                            <i class="ph-fill ph-lightbulb mr-1"></i> Hint: Frame problems as "Data Transport Efficiency" & "Measurement Accuracy".
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Psychometrics -->
+                <div class="bg-nd-card-light dark:bg-nd-card-dark p-5 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 card">
+                    <h3 class="font-bold text-base mb-3">Psychometrics</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2">
+                            <i class="ph-fill ph-wrench text-amber-500 mt-0.5"></i>
+                            <div>
+                                <span class="block text-sm font-bold">Resourcefulness</span>
+                                <span class="text-xs opacity-80">Prefers "Good Enough" fixes over "Gold Plated" rewrites.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="ph-fill ph-target text-red-500 mt-0.5"></i>
+                            <div>
+                                <span class="block text-sm font-bold">Data-Driven Pragmatism</span>
+                                <span class="text-xs opacity-80">"Do you want to shoot darts in the dark?" Sells certainty.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="ph-fill ph-flag text-green-500 mt-0.5"></i>
+                            <div>
+                                <span class="block text-sm font-bold">Mission Oriented</span>
+                                <span class="text-xs opacity-80">Code for "We work hard, tight budget."</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Market Theater & Org Architecture -->
+        <section id="org" class="scroll-mt-24 space-y-4">
+            <details class="group bg-nd-card-light dark:bg-nd-card-dark rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                <summary class="flex items-center justify-between p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    <div class="flex items-center gap-2">
+                        <i class="ph-fill ph-buildings text-xl text-slate-400"></i>
+                        <h2 class="font-bold text-base">Org Architecture: Two Companies</h2>
+                    </div>
+                    <i class="ph-bold ph-caret-down transform group-open:rotate-180 transition-transform"></i>
+                </summary>
+                
+                <div class="p-4 pt-0 border-t border-slate-100 dark:border-slate-700/50 grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 dark:bg-slate-800/20">
+                    <!-- Legacy Side -->
+                    <div class="mt-4">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 px-2 py-0.5 rounded text-xs font-bold uppercase">Legacy B2B</span>
+                            <h3 class="font-bold text-sm">ChannelMeter</h3>
+                        </div>
+                        <ul class="text-xs space-y-2 list-disc pl-4 opacity-80">
+                            <li><strong>Client:</strong> MCNs (Frederator), Brands (Philips).</li>
+                            <li><strong>Product:</strong> "Knowledge Graph" Analytics.</li>
+                            <li><strong>Rev Model:</strong> SaaS Licensing.</li>
+                        </ul>
+                    </div>
+                    <!-- Growth Side -->
+                    <div class="md:mt-4">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 px-2 py-0.5 rounded text-xs font-bold uppercase">Growth B2C</span>
+                            <h3 class="font-bold text-sm">Creator Cash</h3>
+                        </div>
+                        <ul class="text-xs space-y-2 list-disc pl-4 opacity-80">
+                            <li><strong>Client:</strong> Individual Creators/SMBs.</li>
+                            <li><strong>Product:</strong> Mobile Wallet, Instant Pay.</li>
+                            <li><strong>Rev Model:</strong> Transaction/Factoring Fees.</li>
+                        </ul>
+                    </div>
+                </div>
+            </details>
+
+            <details class="group bg-nd-card-light dark:bg-nd-card-dark rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                <summary class="flex items-center justify-between p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    <div class="flex items-center gap-2">
+                        <i class="ph-fill ph-globe text-xl text-slate-400"></i>
+                        <h2 class="font-bold text-base">Market Context: The Pivot</h2>
+                    </div>
+                    <i class="ph-bold ph-caret-down transform group-open:rotate-180 transition-transform"></i>
+                </summary>
+                <div class="p-4 pt-2 border-t border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/20 text-sm">
+                    <p class="mb-3"><strong>The Shift:</strong> From "Vanity Metrics" (Views) to "Business Intelligence" (Cash flow/Equity).</p>
+                    <p class="mb-3"><strong>The Problem:</strong> Banks don't understand creators. "Volatile" income = No credit.</p>
+                    <p><strong>The Play:</strong> Use historical data (ChannelMeter) to underwrite risk (Creator Cash). <span class="text-red-500 font-bold">Risk:</span> Moving from low-risk SaaS to high-risk Lending.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- 5. Technical Forensics -->
+        <section id="tech" class="scroll-mt-24">
+            <h2 class="text-lg font-bold mb-3 px-1 flex items-center gap-2">
+                <i class="ph-fill ph-circuitry text-indigo-500"></i> Technical Forensics
+            </h2>
+            <div class="space-y-3">
+                
+                <!-- Backend -->
+                <div class="bg-nd-card-light dark:bg-nd-card-dark p-4 rounded-lg border-l-4 border-indigo-500 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide">Backend Core</div>
+                            <div class="font-mono text-base font-bold mt-1">Go (Golang) & Cassandra</div>
+                        </div>
+                        <i class="ph-fill ph-database text-2xl text-slate-300 dark:text-slate-600"></i>
+                    </div>
+                    <div class="mt-3 bg-slate-100 dark:bg-slate-800 p-2 rounded text-xs">
+                        <strong class="block text-slate-700 dark:text-slate-300 mb-1">Strategic Implication:</strong>
+                        Cassandra is "Eventually Consistent". Banking needs "Strong Consistency". Bridging this is a major engineering hurdle.
+                    </div>
+                </div>
+
+                <!-- Web Legacy -->
+                <div class="bg-nd-card-light dark:bg-nd-card-dark p-4 rounded-lg border-l-4 border-yellow-500 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide">Legacy Web</div>
+                            <div class="font-mono text-base font-bold mt-1">AngularJS (v1)</div>
+                        </div>
+                        <i class="ph-fill ph-warning text-2xl text-yellow-500"></i>
+                    </div>
+                    <div class="mt-3 bg-yellow-50 dark:bg-yellow-900/20 p-2 rounded text-xs text-yellow-900 dark:text-yellow-100">
+                        <strong class="block mb-1">Critical Technical Debt:</strong>
+                        EOL Software. Hiring bottleneck. Needs a "Strangler Fig" migration strategy.
+                    </div>
+                </div>
+
+                <!-- Fintech -->
+                <div class="bg-nd-card-light dark:bg-nd-card-dark p-4 rounded-lg border-l-4 border-green-500 shadow-sm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide">Fintech Rails</div>
+                            <div class="font-mono text-base font-bold mt-1">Stripe & Shadow Ledger</div>
+                        </div>
+                        <i class="ph-fill ph-money text-2xl text-green-500"></i>
+                    </div>
+                    <div class="mt-3 bg-green-50 dark:bg-green-900/20 p-2 rounded text-xs text-green-900 dark:text-green-100">
+                        <strong class="block mb-1">The "Instant Pay" Logic:</strong>
+                        Algorithms predict earnings -> Advance Cash -> Collect later. If data is wrong, they lose money.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. The "Asks" (Scenarios) -->
+        <section id="scenarios" class="scroll-mt-24">
+            <h2 class="text-lg font-bold mb-3 px-1 flex items-center gap-2">
+                <i class="ph-fill ph-crosshair text-indigo-500"></i> The Likely "Asks"
+            </h2>
+            <div class="space-y-3">
+                <!-- Scenario A -->
+                <details class="group bg-nd-card-light dark:bg-nd-card-dark rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 w-8 h-8 flex items-center justify-center rounded-lg font-bold">A</span>
+                            <div>
+                                <h3 class="font-bold text-sm">The "Strangler Fig" Migration</h3>
+                                <span class="text-xs text-slate-500">AngularJS ➡️ React</span>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down transform group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <div class="px-4 pb-4 pt-0 border-t border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/20">
+                        <p class="text-xs mt-3 text-slate-600 dark:text-slate-300">
+                            <strong>The Play:</strong> Propose a micro-frontend architecture. Build new features in React and embed them into the legacy app, gradually replacing views. Do NOT suggest a full rewrite.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- Scenario B -->
+                <details class="group bg-nd-card-light dark:bg-nd-card-dark rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 w-8 h-8 flex items-center justify-center rounded-lg font-bold">B</span>
+                            <div>
+                                <h3 class="font-bold text-sm">The Fintech Plumber</h3>
+                                <span class="text-xs text-slate-500">ACID vs Eventual Consistency</span>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down transform group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <div class="px-4 pb-4 pt-0 border-t border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/20">
+                        <p class="text-xs mt-3 text-slate-600 dark:text-slate-300">
+                            <strong>The Play:</strong> Demonstrate deep knowledge of distributed systems patterns (Idempotency keys, Saga patterns, Double-entry ledgers) to fix "drift" between internal ledgers and Stripe.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- Scenario C -->
+                <details class="group bg-nd-card-light dark:bg-nd-card-dark rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                    <summary class="flex items-center justify-between p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        <div class="flex items-center gap-3">
+                            <span class="bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 w-8 h-8 flex items-center justify-center rounded-lg font-bold">C</span>
+                            <div>
+                                <h3 class="font-bold text-sm">The Graph Scaler</h3>
+                                <span class="text-xs text-slate-500">TikTok Data Volume</span>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down transform group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <div class="px-4 pb-4 pt-0 border-t border-slate-100 dark:border-slate-700/50 bg-slate-50 dark:bg-slate-800/20">
+                        <p class="text-xs mt-3 text-slate-600 dark:text-slate-300">
+                            <strong>The Play:</strong> Discuss data modeling. Offloading hot data to Redis? Moving from Cassandra to ScyllaDB? Optimizing ingestion pipelines for YouTube Shorts volume.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- 7. Value Proposals (NEW) -->
+        <section id="proposals" class="scroll-mt-24 space-y-4">
+            <h2 class="text-lg font-bold mb-3 px-1 flex items-center gap-2">
+                <i class="ph-fill ph-handshake text-indigo-500"></i> The Win-Win Pitch
+            </h2>
+            
+            <div class="bg-indigo-900 text-white p-4 rounded-xl shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <h3 class="font-bold text-sm mb-1 text-indigo-200 uppercase">The Angle</h3>
+                    <p class="text-sm">"Bay Area devs are too expensive." You aren't another headcount; you are a <strong class="text-indigo-200">Leverage Asset</strong>.</p>
+                </div>
+            </div>
+
+            <!-- Proposal 1: Force Multiplier -->
+            <div class="bg-nd-card-light dark:bg-nd-card-dark p-5 rounded-xl border-l-4 border-indigo-500 shadow-sm card">
+                <div class="flex items-center gap-2 mb-3">
+                    <i class="ph-fill ph-strategy text-2xl text-indigo-500"></i>
+                    <h3 class="font-bold text-base">The Force Multiplier</h3>
+                </div>
+                <div class="space-y-3">
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">The Pitch</span>
+                        <p class="text-sm italic border-l-2 border-indigo-200 dark:border-indigo-800 pl-2">
+                            "You don't need me to write every line. You need me to set architectural 'guardrails' so your junior team can ship fast without breaking the bank."
+                        </p>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">Why it Wins</span>
+                        <p class="text-xs">He buys your <strong class="text-indigo-600 dark:text-indigo-400">Judgment</strong>, not just your hours. High-leverage, lower total cost.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proposal 2: Surgical Strike -->
+            <div class="bg-nd-card-light dark:bg-nd-card-dark p-5 rounded-xl border-l-4 border-red-500 shadow-sm card">
+                <div class="flex items-center gap-2 mb-3">
+                    <i class="ph-fill ph-shield-check text-2xl text-red-500"></i>
+                    <h3 class="font-bold text-base">The Surgical Strike</h3>
+                </div>
+                <div class="space-y-3">
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">The Pitch</span>
+                        <p class="text-sm italic border-l-2 border-red-200 dark:border-red-800 pl-2">
+                            "With Stripe, a race condition isn't a bug; it's a financial loss. I propose a short-term engagement solely to harden your ledgering services."
+                        </p>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">Why it Wins</span>
+                        <p class="text-xs">He pays for <strong class="text-red-600 dark:text-red-400">Peace of Mind</strong> on existential risks without adding a permanent senior salary.</p>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Proposal 3: Pathfinder -->
+             <div class="bg-nd-card-light dark:bg-nd-card-dark p-5 rounded-xl border-l-4 border-teal-500 shadow-sm card">
+                <div class="flex items-center gap-2 mb-3">
+                    <i class="ph-fill ph-compass text-2xl text-teal-500"></i>
+                    <h3 class="font-bold text-base">The Pathfinder</h3>
+                </div>
+                <div class="space-y-3">
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">The Pitch</span>
+                        <p class="text-sm italic border-l-2 border-teal-200 dark:border-teal-800 pl-2">
+                            "Rewriting Angular is a roadmap killer. Let me build the 'Strangler Fig' infrastructure. I cut the path; your team paves the road."
+                        </p>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400 block mb-1">Why it Wins</span>
+                        <p class="text-xs">Solves the hiring bottleneck. You get greenfield work; they handle the tedious migration.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Win-Win Psychology -->
+            <div class="bg-amber-50 dark:bg-amber-900/20 p-4 rounded-xl border border-amber-200 dark:border-amber-800/50">
+                <h3 class="font-bold text-sm mb-3 flex items-center gap-2 text-amber-800 dark:text-amber-200">
+                    <i class="ph-fill ph-lightbulb"></i> Psychology Check
+                </h3>
+                <div class="grid grid-cols-2 gap-4 text-sm">
+                    <div>
+                        <span class="block text-xs font-bold uppercase text-red-600 dark:text-red-400 mb-1"><i class="ph-bold ph-x-circle"></i> Don't Say</span>
+                        <p class="opacity-80">"I cost $X per hour."</p>
+                    </div>
+                    <div>
+                        <span class="block text-xs font-bold uppercase text-green-600 dark:text-green-400 mb-1"><i class="ph-bold ph-check-circle"></i> Do Say</span>
+                        <p class="opacity-80">"I can prevent the Cassandra cluster from crashing during your next viral spike."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Script & Playbook -->
+        <section id="script" class="scroll-mt-24 mb-10">
+             <div class="flex items-center justify-between mb-3 px-1">
+                <h2 class="text-lg font-bold flex items-center gap-2">
+                    <i class="ph-fill ph-chat-text text-indigo-500"></i> Script & Probes
+                </h2>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- Opener -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-600">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-green-500"></div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-green-600 dark:text-green-400 mb-1">The Peer Opener</h3>
+                    <p class="italic text-sm text-slate-700 dark:text-slate-300">
+                        "I’ve been following the journey from the 'Dr. TubeMogul' era of pure analytics to what you’re doing now with Creator Cash. You seem to be the only ones with the <strong class="bg-green-100 dark:bg-green-900/40 px-1 rounded">historical data to underwrite creator risk</strong> properly."
+                    </p>
+                </div>
+
+                <!-- Meter Evasion -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-600">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-red-500"></div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-red-600 dark:text-red-400 mb-1">The "Meter" Evasion</h3>
+                    <p class="italic text-sm text-slate-700 dark:text-slate-300">
+                        <span class="text-xs not-italic block mb-1 opacity-70">If he mentions "Infrastructure":</span>
+                        "Are we talking about the <strong class="bg-red-100 dark:bg-red-900/40 px-1 rounded">data ingestion infrastructure</strong> for the analytics platform, or something else?" (Pivot away from hardware/wifi).
+                    </p>
+                </div>
+
+                <!-- Tech Probe: Fintech -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-600">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-500"></div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-indigo-500 mb-1">Probe: Consistency Drift</h3>
+                    <p class="italic text-sm text-slate-700 dark:text-slate-300">
+                        "Moving from analytics (Eventually Consistent) to banking (ACID) is a huge shift. How have you architected the bridge between the <strong class="bg-indigo-50 dark:bg-indigo-900/40 px-1 rounded">analytics ingestion and the Creator Cash ledger?</strong> Is that integration causing friction?"
+                    </p>
+                </div>
+
+                <!-- The Closer -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-600">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-amber-500"></div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-amber-500 mb-1">The Value Anchor</h3>
+                    <p class="italic text-sm text-slate-700 dark:text-slate-300">
+                        "My goal isn't just to write code. It's to <strong class="bg-amber-100 dark:bg-amber-900/40 px-1 rounded">de-risk this transition</strong>. I want to take that complexity off your core team's plate so they can focus on shipping."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Navigation for Focus Mode -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-2 pt-2 pb-6 md:pb-2 z-50 shadow-lg">
+        <div class="max-w-3xl mx-auto flex justify-around items-center">
+            <a href="#briefing" class="flex flex-col items-center p-2 text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400">
+                <i class="ph-bold ph-info"></i>
+                <span class="text-[10px] mt-0.5">Brief</span>
+            </a>
+            <a href="#profile" class="flex flex-col items-center p-2 text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400">
+                <i class="ph-bold ph-user"></i>
+                <span class="text-[10px] mt-0.5">Profile</span>
+            </a>
+            <a href="#tech" class="flex flex-col items-center p-2 text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400">
+                <i class="ph-bold ph-code"></i>
+                <span class="text-[10px] mt-0.5">Tech</span>
+            </a>
+            <a href="#proposals" class="flex flex-col items-center p-2 text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400">
+                <i class="ph-bold ph-handshake"></i>
+                <span class="text-[10px] mt-0.5">Pitch</span>
+            </a>
+            <a href="#script" class="flex flex-col items-center p-2 text-slate-500 hover:text-indigo-600 dark:hover:text-indigo-400">
+                <i class="ph-bold ph-chats"></i>
+                <span class="text-[10px] mt-0.5">Script</span>
+            </a>
+        </div>
+    </nav>
+
+    <script>
+        // Dark Mode Logic
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        // Check local storage or system preference
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+        } else {
+            htmlElement.classList.remove('dark');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                htmlElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        });
+    </script>
+</body>
+</html>
